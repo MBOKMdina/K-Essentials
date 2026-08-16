@@ -13,7 +13,7 @@ export default function Footer(props)
             <div className="in-footer-header">Browse</div>
             <Link to="/" className="footer-links" onClick={props.pageReloader}>Shop </Link>
             <Link to="/attribution" className="footer-links">Attribution</Link>
-            <a href="https://my-portfolio-b108b8.webflow.io/" className="footer-links">Portfolio</a>
+            <a href="https://khumbomdina.co.za/" className="footer-links">Portfolio</a>
         </div>
         <div className="block contact-block">
             <div className="in-footer-header contact-h1">Contact</div>

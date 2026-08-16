@@ -30,7 +30,7 @@ export default function FooterAlt(props)
         <div className="footer-browse-section">
             <Link to="/" className="footer-links" onClick={props.pageReloader}>Shop </Link>
             <Link to="/attribution" className="footer-links">Attribution</Link>
-            <a href="https://my-portfolio-b108b8.webflow.io/" className="footer-links">Portfolio</a>
+            <a href="https://khumbomdina.co.za/" className="footer-links">Portfolio</a>
         </div>
     </footer>)
 }
