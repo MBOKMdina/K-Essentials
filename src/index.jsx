@@ -15,6 +15,7 @@ import "./Styles/topBars/topBarCart.css"
 import "./Styles/displays/OrderPage.css"
 import "./Styles/topBars/topBarOrder.css"
 import "./Styles/displays/attributions.css"
+import "./Styles/footer.css"
 
 const router = createBrowserRouter([
 {
@@ -23,8 +24,8 @@ const router = createBrowserRouter([
     errorElement: <div>404 not found</div>,
     children: [
     {
-        index: true, // 👈 This is the default route
-        element: <ShopSpecific/> // Replace with your default JSX component
+        index: true,
+        element: <ShopSpecific/>
     },
     {
         path: '/category/:category',

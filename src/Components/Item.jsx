@@ -115,7 +115,7 @@ export default function Item(props)
     {selected && <><div ref={background} className="quantity-background"></div>
     <div ref= {quantityUI} className="quantity">
         <div onClick={toggleQUI} className="close-QUI">
-            <img className="x" src="/Images/close.png"/>
+            <img className="x" src="/Images/close.webp"/>
         </div>
         <div className="quantity-contents">
             <div className="wrapper-QUI">

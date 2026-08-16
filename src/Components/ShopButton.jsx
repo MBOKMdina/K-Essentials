@@ -3,7 +3,7 @@ export default function ShopButton(props)
 {
     return( 
     <Link to="/" className={props.className}>
-        <img className="shop-icon" src="/Images/shop.png" />
+        <img className="shop-icon" src="/Images/shop.webp"/>
         <div className="shop">Shop</div>
     </Link>)
 }

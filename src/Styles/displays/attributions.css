@@ -13,11 +13,10 @@
     bottom: 0px;
     width: 500px;
     display: flow-root;
-    height: calc(100vh - 60px);
+    height: calc(100vh - 80px);
     position: relative;
     background-color: white;
     padding: 20px;
-    padding-bottom: 0px;
 }
 
 .credits-heading
@@ -54,6 +53,13 @@
     .credits
     {
         width: calc(100% - 40px);
-        /*margin-top: 40px;*/
     }   
+}
+
+@media (max-height: 450px)
+{
+    .credits
+    {
+        height: auto;
+    }
 }

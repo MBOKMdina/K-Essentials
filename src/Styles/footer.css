@@ -1,0 +1,277 @@
+.footer-home-page
+{
+    height: 200px;
+    width: calc(100% - 500px);
+    margin-left: 500px;
+    background-color: #D32F2F;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footerAlt-home-page,
+.footerAlt-cart-page,
+.footerAlt-order-page 
+{
+    display: none;
+}
+
+.footer-tradeMark-section
+{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #D32F2F;;
+}
+
+
+.footer-contact-section
+{
+    height: 150px;
+    width: 100%;
+    background-color: #b72b2b;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.footer-browse-section
+{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(152, 33, 33);
+}
+
+.contact-surround
+{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: auto;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column
+}
+
+.footer-cart-page,
+.footer-order-page
+{
+    bottom: 0px;
+    height: 200px;
+    width: 100%;
+    background-color: #D32F2F;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo-contents-footer
+{
+    color: white;
+    display: flex;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: Roboto;
+    align-items: center;
+    text-decoration: none;
+    /*color: white;*/
+    white-space: nowrap;
+    margin-bottom: 10px;
+}
+
+.logo-contents-footer .k-container
+{
+    background-color: white;
+    height: 40px;
+    width: 40px;
+    border-radius: 2px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 30px;
+    color: #D32F2F;
+}
+
+.block
+{
+    width: 200px;
+    color: white;
+}
+
+.browse-block
+{
+    width: auto
+}
+
+.contact-block
+{
+    width: auto;
+}
+
+.in-footer-header
+{
+    font-weight: bold;
+}
+
+.contact-h1
+{
+    margin-bottom: 5px;
+}
+
+.footer-links,
+.footer-contact-links
+{
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-contact-links
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.linkedIn-link
+{
+    margin-bottom: 0px;
+}
+
+.link-text
+{
+    margin-left: 5px;
+}
+
+.footer-links:hover
+{
+    text-decoration: underline;
+}
+
+.contact-icons
+{
+    width: 25px;
+    height: 25px;
+}
+
+@media (max-width: 800px)
+{
+    .footer-home-page,
+    .footer-cart-page,
+    .footer-order-page
+    {
+        display: none;
+    }
+
+    .footerAlt-home-page,
+    .footerAlt-cart-page,
+    .footerAlt-order-page
+    {
+        height: auto;
+        width: 100%;
+        display: block;
+        margin-top: 30px;
+        align-items: center;
+    }
+
+    .footer-links
+    {
+        display: inline;
+        color: white;
+        text-decoration: underline;
+    }
+
+    .footer-contact-links
+    {
+        display: flex;
+        text-decoration: none;
+    }
+
+    .link-text
+    {
+        font-size: 12px;
+    }
+
+    .logo-contents-footer
+    {
+        margin-bottom: 0px;
+    }
+
+}
+
+@media (max-width: 950px) and (max-height: 450px)
+{
+    .footer-home-page
+    {
+        width: calc(100% - 200px);
+        margin-left: 200px;
+    }
+
+    .block
+    {
+        font-size: 14px;
+    }
+
+    .footerAlt-home-page
+    {
+        width: calc(100% - 200px);
+        margin-left: 200px;
+    }
+
+    .footer-tradeMark-section
+    {
+        height: 56px;
+    }
+
+    .logo-contents-footer
+    {
+        font-size: 17.5px;
+    }
+
+    .logo-contents-footer .k-container
+    {
+        height: 28px;
+        width: 28px;
+        border-radius: 1.4px;
+        font-size: 21px;
+    }
+
+    .footer-browse-section
+    {
+        height: 33px;
+        font-size: 13px;
+    }
+
+    .contact-icons
+    {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+@media (max-width: 1200px) and (min-width: 1001px) and (max-height: 900px)
+{
+    .footer-home-page
+    {
+        display: none;
+    }
+
+    .footerAlt-home-page
+    {
+        height: auto;
+        width: calc(100% - 400px);
+        margin-left: 400px;
+        display: block;
+        margin-top: 30px;
+        align-items: center;
+    }
+}

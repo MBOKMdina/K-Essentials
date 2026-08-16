@@ -7,6 +7,8 @@ import Logo from "./Components/Logo.jsx";
 import SearchBar from "./Components/SearchBar.jsx";
 import { Link, Outlet} from 'react-router-dom';
 import Attribution from "./Components/AttributionButton.jsx";
+import Footer from "./Components/Footer.jsx";
+import FooterAlt from "./Components/FooterAlt.jsx";
 export let cart
 
 export default function Shop()
@@ -23,7 +25,8 @@ export default function Shop()
         let quantity = 0
         cart.forEach((item)=>
         {
-            quantity =+ item.quantity;
+            console.log(item);
+            quantity += item.quantity;
         })
         setCartQuantity(quantity);
     }, []);
@@ -84,17 +87,10 @@ export default function Shop()
         })
     }, []);
 
-    /*productData.forEach((product)=>
-    {
-        console.log(product.category);
-    })*/
-
-
-    /*console.log(productData);*/
-
-    return (<>
+    return (
+    <>
         <div className="side-bar">
-            <img alt="Johannesburg CBD" className="johannesburg" src="/Images/Joburg(CBD).jpg" />
+            <img alt="Light Trails" className="light-trails" src="/Images/light-trails.webp" />
         </div>
         <div className="top-bar">
             <div className="top-section">
@@ -109,7 +105,7 @@ export default function Shop()
                 />
                 <Attribution className="attribution"/>
                 <Link to="/cart" className="cart-container">
-                    <img alt="Cart-icon" className="cart-icon" src="/Images/cart-basket-icon.png" />
+                    <img alt="Cart-icon" className="cart-icon" src="/Images/cart-icon.webp" />
                     <div className="cart">Cart</div>
                     {cartQuantity !== 0 && <div className="cart-quantity">{cartQuantity}</div>}
                 </Link>
@@ -195,7 +191,14 @@ export default function Shop()
                 /></>}             
             </div>
         </div>
-        <div className="shop-heading">Products</div>
+        {/*<div className="shop-heading">Products</div>*/}
         <Outlet context={{reload, productData, setCartQuantity}}/>
+        <Footer className="footer-home-page" pageReloader = {reloadPage}/>
+        <FooterAlt className="footerAlt-home-page" pageReloader = {reloadPage}/>
     </>)
 }
+
+/*export default function Shop()
+{
+    return(<Logo className="logo-contents-thumbnail"/>)
+}*/

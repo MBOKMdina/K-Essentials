@@ -3,6 +3,8 @@ import ItemOrder from "./Components/ItemOrder.jsx";
 import Logo from "./Components/Logo.jsx";
 import Attribution from "./Components/AttributionButton.jsx";
 import ShopButton from "./Components/shopButton.jsx";
+import Footer from "./Components/Footer.jsx";
+import FooterAlt from "./Components/FooterAlt.jsx";
 
 export default function OrderPage()
 {
@@ -52,16 +54,22 @@ export default function OrderPage()
             <ShopButton className="home-page-link-order"/>
             <Attribution className="attribution-order"/>
         </div>
-        <div className="receipt-display">
-            <div className="order-confirmation">Order confirmed</div>
-            <div className="encouragement">Thank you for purchasing from K-essentials online store!</div>
-            <div className="order-number"><span>Order ID:</span> {order.id}</div>
-            <div className="total-paid"><span>Toal paid:</span> R {order.totalPrice}</div>
-            <div className="border"></div>
-            <div className="item-details">
-                <div className="your-items">Your items</div>
-                {items}
+        <div className="order-page-display">
+            <div className="order-flex-1">
+                <div className="receipt-display">
+                    <div className="order-confirmation">Order confirmed</div>
+                    <div className="encouragement">Thank you for purchasing from K-essentials online store!</div>
+                    <div className="order-number"><span>Order ID:</span> {order.id}</div>
+                    <div className="total-paid"><span>Toal paid:</span> R {order.totalPrice}</div>
+                    <div className="border"></div>
+                    <div className="item-details">
+                        <div className="your-items">Your items</div>
+                        {items}
+                    </div>
+                </div>
             </div>
+            <Footer className="footer-order-page"/>
+            <FooterAlt className="footerAlt-order-page"/>
         </div>
     </>)
 }

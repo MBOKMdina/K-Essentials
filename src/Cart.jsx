@@ -6,6 +6,8 @@ import OrderBox from "./Components/OrderBox.jsx";
 import { Link } from 'react-router-dom'
 import ShopButton from "./Components/shopButton.jsx";
 import Attribution from "./Components/AttributionButton.jsx";
+import Footer from "./Components/Footer.jsx";
+import FooterAlt from "./Components/FooterAlt.jsx";
 
 export default function Cart()
 {
@@ -74,47 +76,55 @@ export default function Cart()
     }
 
     return(
-    <><div className="top-bar-cart">
-        <div className="deco-2"></div>
-        <div className="decorative-strip-container">
-            <img src="/Images/Joburg(CBD).jpg" className="decorative-strip"/>
-            <div className="decorative-cube"></div>
-        </div>
-        <div className="left-package">
-            <Logo className="logo-contents-cart"/>
-            <div className="link-enclosed">
-                <ShopButton className="home-page-link"/>
+    <>
+        <div className="top-bar-cart">
+            <div className="deco-2"></div>
+            <div className="decorative-strip-container">
+                <img src="/Images/urban-track.webp" className="decorative-strip"/>
+                <div className="decorative-cube"></div>
+            </div>
+            <div className="left-package">
+                <Logo className="logo-contents-cart"/>
+                <div className="link-enclosed">
+                    <ShopButton className="home-page-link"/>
+                </div>
+            </div>
+            <div className="right-package">
+                <SearchBar 
+                    products={productData}
+                    clicked={()=>
+                    {
+                        /*reloadPage();*/
+                    }}
+                    className="search-bar-cart"
+                />
+                <Attribution className="attribution-cart"/>
             </div>
         </div>
-        <div className="right-package">
-            <SearchBar 
-                products={productData}
-                clicked={()=>
-                {
-                    /*reloadPage();*/
-                }}
-                className="search-bar-cart"
-            />
-            <Attribution className="attribution-cart"/>
+        <div className="cart-page-display">
+            <div className="cart-flex-1">
+                <div className="cart-display">
+                    {cart.length === 0 && <div className="empty-cart">items added to cart and total price summary will display here</div>}
+                    <div className="section1">
+                        <div className="cart-heading">Cart</div>
+                        {cartItems.length === 0 && cart.length !== 0 && 
+                        <>
+                            <div className="loading">Loading...</div>
+                            <div>Make sure your connected to the internet!</div>
+                        </>}
+                        {cartItems}
+                    </div>
+                    <div className="section2">
+                        {cart.length !== 0 && <OrderBox
+                            key={newKey}
+                            cart={cart}
+                            products={productData}
+                        />}
+                    </div>
+                </div>
+            </div>
+            <Footer className="footer-cart-page"/>
+            <FooterAlt className="footerAlt-cart-page"/>
         </div>
-    </div>
-    <div className="cart-display">
-        {cart.length === 0 && <div className="empty-cart">items added to cart and total price summary will display here</div>}
-        <div className="section1">
-            <div className="cart-heading">Cart</div>
-            {cartItems.length === 0 && cart.length !== 0 && 
-            <>
-                <div className="loading">Loading...</div>
-                <div>Make sure your connected to the internet!</div>
-            </>}
-            {cartItems}
-        </div>
-        <div className="section2">
-            {cart.length !== 0 && <OrderBox
-                key={newKey}
-                cart={cart}
-                products={productData}
-            />}
-        </div>
-    </div></>)
+    </>)
 }

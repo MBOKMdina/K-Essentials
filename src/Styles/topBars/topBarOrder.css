@@ -6,10 +6,12 @@
     padding: 10px 20px;
     justify-content: space-between;
     align-items: center;
-    background-color: red;
+    background-color: white;
+    border-bottom: solid;
+    border-color: #D32F2F;
+    border-width: 5px;
     height: 40px;
     position: fixed;
-    /*top: 0px;*/
     overflow: hidden;
     z-index: 1;
 }
@@ -21,7 +23,7 @@
     font-weight: bold;
     align-items: center;
     text-decoration: none;
-    color: black;
+    font-family: Roboto;
     height: 40px;
     width: auto;
     white-space: nowrap;
@@ -29,7 +31,7 @@
 
 .logo-contents-order .k-container
 {
-    background-color: white;
+    background-color: #D32F2F;
     height: 40px;
     width: 40px;
     border-radius: 2px;
@@ -37,7 +39,7 @@
     justify-content: space-around;
     align-items: center;
     font-size: 30px;
-    color: darkred;
+    color: white;
 }
 
 .attribution-order
@@ -46,7 +48,7 @@
     padding: 10px 15px;
     background-color: lightgray;
     border-radius: 38px;
-    font-family: "Roboto";
+    font-family: 'Poppins';
     cursor: pointer;
     text-decoration: none;
     color: black;
@@ -66,7 +68,7 @@
 
 .home-page-link-order:hover
 {
-    background-color: rgb(220, 0, 0);
+    background-color: lightgray;
 }
 
 @media(max-width: 450px)
@@ -83,7 +85,6 @@
 
     .logo-contents-order .k-container
     {
-        background-color: white;
         height: 32px;
         width: 32px;
         border-radius: 2px;
@@ -91,7 +92,6 @@
         justify-content: space-around;
         align-items: center;
         font-size: 24px;
-        color: darkred;
     }
 
     .top-bar-order

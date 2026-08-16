@@ -2,14 +2,14 @@
 {
     background-color: lightgray;
     /*display: flow-root;*/
-    padding: 20px 0px;
+    /*padding: 20px 0px;*/
 }
 
 .receipt-display
 {
     margin-left: 50%;
     transform: translateX(-50%);
-    margin-top: 60px;
+    margin-top: 80px;
     margin-right: 20px;
     bottom: 0px;
     width: 500px;
@@ -100,11 +100,11 @@ span
     margin-bottom: 10px;
 }
 
-@media (max-width: 450px)
+@media (max-width: 550px)
 {
     .receipt-display
     {
         width: calc(100% - 40px);
-        /*margin-top: 40px;*/
+        margin-right: 0px;
     }
 }
